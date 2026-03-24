@@ -1,0 +1,14 @@
+//
+//  ViewController.h
+//  detectscreensaver
+//
+//  Created by Alejandra on 23/03/2026.
+//
+
+#import <Cocoa/Cocoa.h>
+
+@interface ViewController : NSViewController
+
+
+@end
+

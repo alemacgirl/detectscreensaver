@@ -1,0 +1,34 @@
+{
+  "fill" : "system-light",
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "image-name" : "422-4225394_mac-png-4k-transparent-png-computer-monitor-png.png",
+          "name" : "422-4225394_mac-png-4k-transparent-png-computer-monitor-png",
+          "position" : {
+            "scale" : 0.9,
+            "translation-in-points" : [
+              0.5,
+              36
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
